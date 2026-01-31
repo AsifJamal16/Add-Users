@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+body{
+    background-color: #222;
+}
+.cont{
+    height: 500px;
+    width: 400px;
+    background-color: #555;
+    border: 1px solid gray;
+    
+    margin-left: 40%;
+    margin-top: 5%;
+    border-radius: 12px;
+}
+h1{
+    text-align: center;
+    margin-top: 12px;
+    font-size: 25px;
+}
+input{
+    height: 40px;
+    width: 300px;
+    margin-left: 10%;
+    border-radius: 8px;
+    font-size: 17px;
+    padding-left: 4px;
+    background-color: gray;
+    color: white;
+    border: 1px solid gray;
+}
+input::placeholder{
+    color: rgb(236, 230, 230);
+}
+label{
+    margin-left: 10%;
+    font-size: 19px;
+}
+#userbio{
+    height: 80px;
+    max-width: 300px;
+    min-width: 300px;
+    margin-left: 10%;
+    background-color: gray;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    color: white;
+}
+button{
+    height: 35px;
+    width: 300px;
+    margin-left: 10%;
+    border:none;
+    border-radius: 8px;
+    background-color: gray;
+    color: white;
+    font-size: 20px;
+    font-weight: bolder;
+    cursor: pointer;
+}
+.userimg{
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.usersinfo{
+    max-width: 80%;
+    margin-left: 10%;
+    margin-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.userdiv{
+    min-height: 250px;
+    width: 220px;
+    background-color: #555;
+    border-radius: 12px;
+    border: 1px solid gray;
+    margin: 20px;
+}
+.userimg{
+    height: 80px;
+    width: 80px;
+    border-radius: 40px;
+    object-fit: cover;
+    margin-top: 30px;
+    margin-left: 70px;
+}
+.usernameh2{
+    text-align: center;
+}
+.userrolh3{
+    text-align: center;
+}
+.userbioh4{
+    margin-left: 5px;
+    font-size: 14px;
+}
